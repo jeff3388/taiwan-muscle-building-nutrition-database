@@ -1,0 +1,54 @@
+[
+  {
+    "goal": "general_health",
+    "goal_zh": "一般健康維持（無規律訓練）",
+    "g_per_kg_min": 0.8,
+    "g_per_kg_max": 1.0,
+    "evidence_grade": "A",
+    "key_reference": "衛福部 DRIs 第八版（2020）；WHO/FAO/UNU Protein Requirements (2007)",
+    "example_70kg_g": { "min": 56, "max": 70 },
+    "practical_note_zh": "久坐辦公族最低需求。長期攝取不足易造成肌肉流失，尤其 40 歲後肌少症風險上升"
+  },
+  {
+    "goal": "muscle_gain",
+    "goal_zh": "增肌（阻力訓練，每週 3 次以上）",
+    "g_per_kg_min": 1.6,
+    "g_per_kg_max": 2.2,
+    "evidence_grade": "A",
+    "key_reference": "Morton RW et al. (2018) Br J Sports Med. PMID: 28698222；Stokes T et al. (2018) Nutrients. PMID: 30181496",
+    "example_70kg_g": { "min": 112, "max": 154 },
+    "practical_note_zh": "Morton (2018) meta-analysis（n=1,800）顯示每日 1.62g/kg 為肌肉合成停止的邊際點（plateau）。訓練初期（前 3 個月）即使攝取 1.0g/kg 也有顯著增肌效果；進階訓練者需更高攝取量",
+    "distribution_note_zh": "建議分散至每餐 0.4g/kg（約 25–40g），每 3–5 小時一次，最大化每餐肌肉蛋白合成反應（Moore et al., 2012）",
+    "timing_note_zh": "訓練後 2 小時內攝取 20–40g 蛋白質可強化肌肉合成，但研究顯示「每日總量」比「時機點」更關鍵（Schoenfeld & Aragon, 2018）"
+  },
+  {
+    "goal": "fat_loss_muscle_preservation",
+    "goal_zh": "減脂保肌（熱量赤字期間）",
+    "g_per_kg_min": 2.0,
+    "g_per_kg_max": 2.4,
+    "evidence_grade": "A",
+    "key_reference": "Helms ER et al. (2014) Int J Sport Nutr Exerc Metab. PMID: 24299050；Longland TM et al. (2016) Am J Clin Nutr. PMID: 26960445",
+    "example_70kg_g": { "min": 140, "max": 168 },
+    "practical_note_zh": "熱量赤字期間提高蛋白質攝取（2.0–2.4g/kg）可有效保留肌肉質量。Longland (2016) 隨機對照研究顯示高蛋白組（2.4g/kg）相比低蛋白組（1.2g/kg）在 4 週後增加 1.2kg 肌肉、額外減少 0.5kg 脂肪"
+  },
+  {
+    "goal": "endurance_sport",
+    "goal_zh": "耐力運動（跑步、騎車、游泳）",
+    "g_per_kg_min": 1.2,
+    "g_per_kg_max": 1.6,
+    "evidence_grade": "A",
+    "key_reference": "Thomas DT et al. (2016) ACSM/AND/DC Position Paper. PMID: 27136955",
+    "example_70kg_g": { "min": 84, "max": 112 },
+    "practical_note_zh": "耐力運動的蛋白質需求主要用於修復運動引起的肌肉損傷，而非肌肉增長。馬拉松跑者和鐵人三項選手建議攝取上限 1.6g/kg"
+  },
+  {
+    "goal": "older_adult_55plus",
+    "goal_zh": "55 歲以上（預防肌少症）",
+    "g_per_kg_min": 1.2,
+    "g_per_kg_max": 1.6,
+    "evidence_grade": "A",
+    "key_reference": "Bauer J et al. (2013) PROT-AGE Study Group. J Am Med Dir Assoc. PMID: 23867520",
+    "example_70kg_g": { "min": 84, "max": 112 },
+    "practical_note_zh": "老年人對蛋白質的合成反應（anabolic resistance）下降，每餐需要更高蛋白質攝取量（≥ 30g）才能充分刺激肌肉合成。均勻分配至三餐比集中在晚餐更有效"
+  }
+]

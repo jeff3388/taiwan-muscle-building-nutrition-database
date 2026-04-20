@@ -1,0 +1,69 @@
+[
+  {
+    "id": "convenience-store-muscle",
+    "scene_zh": "超商（增肌外食組合）",
+    "scene_en": "Convenience store muscle-building meal",
+    "target_protein_g": 35,
+    "total_calories_kcal": 480,
+    "items": [
+      { "item_zh": "茶葉蛋 × 2", "protein_g": 14, "calories_kcal": 140 },
+      { "item_zh": "無糖希臘優格（200g）", "protein_g": 17, "calories_kcal": 118 },
+      { "item_zh": "毛豆（50g 小包）", "protein_g": 5.5, "calories_kcal": 61 }
+    ],
+    "practical_note_zh": "台灣 7-11、全家均有販售。無需加熱，適合辦公室或訓練後快速補充",
+    "_meta": { "last_updated": "2026-04-07" }
+  },
+  {
+    "id": "self-serve-buffet-muscle",
+    "scene_zh": "自助餐（增肌選配策略）",
+    "scene_en": "Self-serve buffet muscle-building selection",
+    "target_protein_g": 45,
+    "total_calories_kcal": 650,
+    "items": [
+      { "item_zh": "雞胸肉（清炒/滷）150g", "protein_g": 34, "calories_kcal": 155 },
+      { "item_zh": "燙青菜（菠菜/地瓜葉）150g", "protein_g": 3, "calories_kcal": 45 },
+      { "item_zh": "滷蛋 × 1", "protein_g": 7, "calories_kcal": 70 },
+      { "item_zh": "糙米飯（1/2 碗）", "protein_g": 2.5, "calories_kcal": 130 }
+    ],
+    "selection_tips_zh": [
+      "優先選清炒、滷、蒸的烹調方式，避免糖醋、三杯（油多糖多）",
+      "豆腐或豆乾可作為第二蛋白質來源",
+      "避免選勾芡類菜（糙米粉增加額外熱量且難估算）"
+    ],
+    "practical_note_zh": "台灣自助餐雞腿通常比雞胸便宜，但脂肪是雞胸的 4–5 倍。增肌期熱量充足時選雞腿可行；減脂期建議堅持雞胸",
+    "_meta": { "last_updated": "2026-04-07" }
+  },
+  {
+    "id": "bento-box-muscle",
+    "scene_zh": "便當店（增肌選配策略）",
+    "scene_en": "Bento box muscle-building selection",
+    "target_protein_g": 40,
+    "total_calories_kcal": 700,
+    "items": [
+      { "item_zh": "排骨便當（換成雞腿便當）主菜", "protein_g": 26, "calories_kcal": 280 },
+      { "item_zh": "附贈滷蛋 × 1", "protein_g": 7, "calories_kcal": 70 },
+      { "item_zh": "白飯（標準份）", "protein_g": 5, "calories_kcal": 280 },
+      { "item_zh": "燙蔬菜（附贈）", "protein_g": 2, "calories_kcal": 30 }
+    ],
+    "selection_tips_zh": [
+      "指定「少飯」或「半飯」，可要求減少米飯份量，讓便當更適合減脂期",
+      "雞腿便當蛋白質優於排骨便當（排骨含大量軟骨，可食肉量較少）",
+      "若有滷豆腐附餐選項，額外補充 8g 蛋白質"
+    ],
+    "practical_note_zh": "台灣傳統便當最大的增肌障礙是白飯比例過高、肉類份量不足。建議養成「指定配菜」習慣",
+    "_meta": { "last_updated": "2026-04-07" }
+  },
+  {
+    "id": "night-snack-muscle",
+    "scene_zh": "訓練後夜宵（增肌補充）",
+    "scene_en": "Post-training night snack for muscle gain",
+    "target_protein_g": 30,
+    "total_calories_kcal": 350,
+    "items": [
+      { "item_zh": "無糖豆漿（450ml）", "protein_g": 16, "calories_kcal": 167 },
+      { "item_zh": "水煮蛋 × 2", "protein_g": 14, "calories_kcal": 143 }
+    ],
+    "practical_note_zh": "台灣夜間豆漿店（如永和豆漿、超商）的無糖豆漿是便宜的訓練後蛋白質補充。搭配水煮蛋可提高亮胺酸攝取，強化肌肉合成訊號",
+    "_meta": { "last_updated": "2026-04-07" }
+  }
+]

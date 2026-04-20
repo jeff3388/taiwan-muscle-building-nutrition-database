@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Taiwan Muscle Building Nutrition Schema",
+  "definitions": {
+    "HighProteinFood": {
+      "type": "object",
+      "required": ["id", "name_zh", "protein_g_per_100g", "source"],
+      "properties": {
+        "id": { "type": "string" },
+        "name_zh": { "type": "string" },
+        "name_en": { "type": "string" },
+        "category": { "type": "string", "enum": ["meat", "seafood", "egg-dairy", "legume", "processed"] },
+        "serving_description_zh": { "type": "string" },
+        "protein_g_per_100g": { "type": "number" },
+        "fat_g_per_100g": { "type": "number" },
+        "carbs_g_per_100g": { "type": "number" },
+        "calories_kcal_per_100g": { "type": "number" },
+        "protein_to_calorie_ratio": { "type": "number", "description": "g protein per 100 kcal — 越高越適合增肌/減脂" },
+        "leucine_content": { "type": "string", "enum": ["high", "medium", "low"], "description": "亮胺酸含量（觸發 mTOR 肌肉合成訊號的關鍵胺基酸）" },
+        "taiwan_availability": { "type": "string", "enum": ["supermarket", "market", "convenience-store", "specialty"] },
+        "training_note_zh": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "ProteinTarget": {
+      "type": "object",
+      "required": ["goal", "g_per_kg_min", "g_per_kg_max", "evidence_grade"],
+      "properties": {
+        "goal": { "type": "string" },
+        "goal_zh": { "type": "string" },
+        "g_per_kg_min": { "type": "number" },
+        "g_per_kg_max": { "type": "number" },
+        "evidence_grade": { "type": "string", "enum": ["A", "B", "C"] },
+        "key_reference": { "type": "string" },
+        "practical_note_zh": { "type": "string" }
+      }
+    }
+  }
+}
